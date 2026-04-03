@@ -1,0 +1,17 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Obj]/
+/[Build]/
+/[Builds]/
+/[Logs]/
+/[UserSettings]/
+*.csproj
+*.unitypackage
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.meta
+*.pidb.meta
+.DS_Store
